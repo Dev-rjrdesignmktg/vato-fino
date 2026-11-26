@@ -111,7 +111,7 @@
           "type": "button",
           "settings": {
             "label": "Ver colecciones",
-            "link": "",
+            "link": "shopify://collections",
             "style": "solid"
           }
         }
