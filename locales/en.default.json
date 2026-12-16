@@ -937,6 +937,11 @@
             "many": "Enter at least %{count} characters."
           }
         }
+      },
+      "wallets": {
+        "first_shipment_shipping_option": {
+          "many": "First shipments: {{options}}"
+        }
       }
     },
     "page_titles": {
@@ -1029,6 +1034,26 @@
             "banner_due": {
               "many": "Payment is due in {{count}} days."
             }
+          },
+          "draft": {
+            "submitted": {
+              "balance": {
+                "due_after_checkout": {
+                  "day": {
+                    "many": "You must pay the balance {{count}} days after completing the purchase."
+                  },
+                  "week": {
+                    "many": "You must pay the balance {{count}} weeks after completing the purchase."
+                  },
+                  "month": {
+                    "many": "You must pay the balance {{count}} months after completing the purchase."
+                  },
+                  "year": {
+                    "many": "You must pay the balance {{count}} years after completing the purchase."
+                  }
+                }
+              }
+            }
           }
         }
       },
@@ -1078,6 +1103,20 @@
       "edit_summary": {
         "updated_count": {
           "many": "The order was updated {{count}} times"
+        }
+      },
+      "due_after_checkout": {
+        "day": {
+          "many": "Expires {{count}} days after completing the purchase"
+        },
+        "week": {
+          "many": "Expires {{count}} weeks after completing the purchase"
+        },
+        "month": {
+          "many": "Expires {{count}} months after completing the purchase"
+        },
+        "year": {
+          "many": "Expires {{count}} years after completing the purchase"
         }
       }
     },
